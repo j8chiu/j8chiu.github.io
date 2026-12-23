@@ -43,17 +43,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.publications-section .publication-venue {
-  padding: 2px 7px;
-  border-radius: 4px;
-  background-color: color-mix(in srgb, var(--page-accent) 12%, transparent);
-  color: var(--page-accent);
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 1.4;
-  white-space: nowrap;
-}
-
 .publications-section .publication-title {
   color: var(--page-accent);
   margin: 0 0 6px;
