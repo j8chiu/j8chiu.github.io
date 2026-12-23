@@ -100,6 +100,8 @@
 }
 
 .publications-section .publication-figure {
+  --frame-radius: 6px;
+  --badge-height: 19px;
   position: relative;
   min-width: 0;
   margin: 0;
@@ -115,7 +117,7 @@
   overflow: hidden;
   background: #fff;
   border: 1px solid var(--page-line);
-  border-radius: 6px;
+  border-radius: var(--frame-radius);
   text-decoration: none;
 }
 
@@ -132,17 +134,21 @@
   border-radius: 0;
 }
 
-/* Overlap the frame's padding so the badge stays clear of the diagram. */
+/* Keep the 16:9 diagram below the corner label, even on narrow screens. */
+.publications-section .publication-figure a:has(+ .iclr-badge) {
+  box-sizing: content-box;
+  padding-top: var(--badge-height);
+}
+
 .publications-section .iclr-badge {
   position: absolute;
-  top: 8px;
-  left: 6px;
-  transform: translateY(-100%);
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: #60c332;
-  color: #142615;
-  font: 700 11px/1.2 var(--ui-font);
+  top: 0;
+  left: 0;
+  padding: 0 8px;
+  border-radius: var(--frame-radius) 0 4px 0;
+  background: #39754a;
+  color: #fff;
+  font: 600 11px/var(--badge-height) var(--ui-font);
   letter-spacing: 0.02em;
   white-space: nowrap;
   pointer-events: none;
@@ -203,11 +209,13 @@
     padding: 4px;
   }
 
+  .publications-section .publication-figure {
+    --badge-height: 16px;
+  }
+
   .publications-section .iclr-badge {
-    top: 4px;
-    left: 4px;
-    padding: 3px 7px;
-    font-size: 10px;
+    padding: 0 6px;
+    font-size: 9.5px;
   }
 
   .publications-section .publication-resources {
