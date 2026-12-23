@@ -1,7 +1,8 @@
 - id: student-curriculum
   title: "Less Data, Better Timing: Student–Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding"
-  venue: arXiv preprint
-  year: 2026
+  venue: ICLR
+  year: 2027
+  status: Accepted
   authors:
     - name: Jiacheng Qiu
       highlight: true
@@ -16,6 +17,7 @@
   image_alt: "Student-curriculum coupling diagram showing the acquisition, reactivation, and suspension of training examples during selective on-policy distillation."
   paper_url: https://arxiv.org/abs/2609.40055
   pdf_url: https://arxiv.org/pdf/2609.40055
+  openreview_url: https://openreview.net/forum?id=uzKM6hiPQp
 
 - id: icu-trace
   title: "ICU-TRACE: Forecasting of Agitation in the ICU Setting from Bedside Video Using a Temporal Risk-Aware Causal Encoder"
@@ -87,8 +89,9 @@
 
 - id: pde-obs
   title: "PDE-OBS: Controlled Evaluation Across Observation Patterns"
-  venue: arXiv preprint
-  year: 2026
+  venue: ICLR
+  year: 2027
+  status: Accepted
   authors:
     - name: Ruichen Xu
     - name: Siyao Wang
@@ -107,6 +110,7 @@
   image_alt: "PDE-OBS overview showing controlled PDE datasets, observation patterns, and evaluation across distribution shifts."
   paper_url: https://arxiv.org/abs/2609.36521
   pdf_url: https://arxiv.org/pdf/2609.36521
+  openreview_url: https://openreview.net/forum?id=HeRiQIEY54
 
 - id: scope
   title: "SCOPE: Observation-Conditioned Full-Target Prediction for Sparse PDE Inference"

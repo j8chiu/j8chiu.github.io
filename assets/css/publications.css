@@ -188,7 +188,7 @@
   }
 
   .publications-section .publication-resources {
-    gap: 16px;
+    gap: 0 10px;
   }
 
   .publications-section .publication-resources a {
