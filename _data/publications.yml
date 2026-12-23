@@ -19,6 +19,31 @@
   pdf_url: https://arxiv.org/pdf/2609.40055
   openreview_url: https://openreview.net/forum?id=uzKM6hiPQp
 
+- id: pde-obs
+  title: "PDE-OBS: Controlled Evaluation Across Observation Patterns"
+  venue: ICLR
+  year: 2027
+  status: Accepted
+  authors:
+    - name: Ruichen Xu
+    - name: Siyao Wang
+    - name: Fang Wan
+    - name: Jiacheng Qiu
+      highlight: true
+    - name: Wenhan Gao
+    - name: Jiaxing Zhang
+    - name: Linsey Pang
+    - name: Ravid Shwartz Ziv
+    - name: Yann LeCun
+    - name: Yuefan Deng
+  image: /assets/img/publications/pde-obs.png
+  image_width: 960
+  image_height: 540
+  image_alt: "PDE-OBS overview showing controlled PDE datasets, observation patterns, and evaluation across distribution shifts."
+  paper_url: https://arxiv.org/abs/2609.36521
+  pdf_url: https://arxiv.org/pdf/2609.36521
+  openreview_url: https://openreview.net/forum?id=HeRiQIEY54
+
 - id: icu-trace
   title: "ICU-TRACE: Forecasting of Agitation in the ICU Setting from Bedside Video Using a Temporal Risk-Aware Causal Encoder"
   venue: bioRxiv preprint
@@ -86,31 +111,6 @@
   image_alt: "On-policy distillation diagram showing student rollouts, feedback from a backdoored teacher, and student updates through a KL reward."
   paper_url: https://arxiv.org/abs/2610.07654
   pdf_url: https://arxiv.org/pdf/2610.07654
-
-- id: pde-obs
-  title: "PDE-OBS: Controlled Evaluation Across Observation Patterns"
-  venue: ICLR
-  year: 2027
-  status: Accepted
-  authors:
-    - name: Ruichen Xu
-    - name: Siyao Wang
-    - name: Fang Wan
-    - name: Jiacheng Qiu
-      highlight: true
-    - name: Wenhan Gao
-    - name: Jiaxing Zhang
-    - name: Linsey Pang
-    - name: Ravid Shwartz Ziv
-    - name: Yann LeCun
-    - name: Yuefan Deng
-  image: /assets/img/publications/pde-obs.png
-  image_width: 960
-  image_height: 540
-  image_alt: "PDE-OBS overview showing controlled PDE datasets, observation patterns, and evaluation across distribution shifts."
-  paper_url: https://arxiv.org/abs/2609.36521
-  pdf_url: https://arxiv.org/pdf/2609.36521
-  openreview_url: https://openreview.net/forum?id=HeRiQIEY54
 
 - id: scope
   title: "SCOPE: Observation-Conditioned Full-Target Prediction for Sparse PDE Inference"

@@ -11,7 +11,7 @@ layout: homepage
 </section>
 
 <aside id="iclr-2027" class="content-section announcement" aria-label="Publication news">
-  <p><time datetime="2026-12">Dec 2026</time> · Our papers <a href="#student-curriculum-title">Less Data, Better Timing (SCC)</a> and <a href="#pde-obs-title">PDE-OBS</a> were accepted to <strong>ICLR 2027</strong>.</p>
+  <p><time datetime="2026-12">Dec 2026</time> · <span aria-hidden="true">🎉</span> I’m thrilled to share that <a href="#student-curriculum-title">SCC</a> and <a href="#pde-obs-title">PDE-OBS</a> were accepted to <strong>ICLR 2027!</strong></p>
 </aside>
 
 {% include publication-list.html %}
