@@ -134,12 +134,6 @@
   border-radius: 0;
 }
 
-/* Keep the 16:9 diagram below the corner label, even on narrow screens. */
-.publications-section .publication-figure a:has(+ .iclr-badge) {
-  box-sizing: content-box;
-  padding-top: var(--badge-height);
-}
-
 .publications-section .iclr-badge {
   position: absolute;
   top: 0;
