@@ -132,6 +132,22 @@
   border-radius: 0;
 }
 
+/* Overlap the frame's padding so the badge stays clear of the diagram. */
+.publications-section .iclr-badge {
+  position: absolute;
+  top: 8px;
+  left: 6px;
+  transform: translateY(-100%);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #60c332;
+  color: #142615;
+  font: 700 11px/1.2 var(--ui-font);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 .publications-section .publication-zoom {
   position: absolute;
   right: 6px;
@@ -185,6 +201,13 @@
 
   .publications-section .publication-figure a {
     padding: 4px;
+  }
+
+  .publications-section .iclr-badge {
+    top: 4px;
+    left: 4px;
+    padding: 3px 7px;
+    font-size: 10px;
   }
 
   .publications-section .publication-resources {
