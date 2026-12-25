@@ -84,12 +84,15 @@
     - name: Yunsoo Kim
     - name: Jiacheng Qiu
       highlight: true
+    - name: Charles B. Mikell
     - name: Petar M. Djurić
     - name: Sima Mofakham
   image: /assets/img/publications/confidence-inflation.png
   image_width: 2000
   image_height: 677
   image_alt: "Automation rate and error rate across confidence thresholds, comparing SFT, untreated RL, and RL with RMA."
+  paper_url: https://arxiv.org/abs/2612.40101
+  pdf_url: https://arxiv.org/pdf/2612.40101
 
 - id: opd-safety
   title: "Does On-Policy Distillation for Safety Pose Backdoor Risks?"
