@@ -289,7 +289,11 @@ header.site-profile {
   font-variant-numeric: tabular-nums;
 }
 
-.announcement p:first-child a:first-of-type {
+.announcement p:first-child {
+  text-wrap: balance;
+}
+
+.announcement .news-paper {
   font-weight: 600;
 }
 

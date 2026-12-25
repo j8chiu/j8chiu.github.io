@@ -18,15 +18,15 @@ layout: homepage
     <li>
       <time datetime="2026-12">Dec 2026</time>
       <div>
-        <p><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ scc.openreview_url }}">Less Data, Better Timing&nbsp;(SCC)</a> was accepted to <strong>ICLR 2027!</strong></p>
+        <p><span aria-hidden="true">🎉</span> Our paper <a class="news-paper" href="{{ scc.openreview_url }}">Less Data, Better Timing&nbsp;(SCC)</a> was accepted to <strong>ICLR 2027!</strong></p>
         <p>In on-policy distillation, the value of supervision changes as a vision-language model learns. We introduce Student–Curriculum Coupling, in which the curriculum guides the student and the student’s progress determines which examples to use next. <a href="{{ scc.paper_url }}" aria-label="Read Less Data, Better Timing on arXiv">[arXiv]</a></p>
       </div>
     </li>
     <li>
       <time datetime="2026-12">Dec 2026</time>
       <div>
-        <p><span aria-hidden="true">🎉</span> Our paper <a href="{{ pde_obs.openreview_url }}">PDE-OBS</a>, led by <a href="{{ site.data.author_links['Ruichen Xu'] }}">Ruichen Xu</a>, was accepted to <strong>ICLR 2027!</strong></p>
-        <p>Our benchmark tests how well models reconstruct and forecast physical fields as the number and locations of sensors change. <a href="{{ pde_obs.paper_url }}" aria-label="Read PDE-OBS on arXiv">[arXiv]</a></p>
+        <p><span aria-hidden="true">🎉</span> Congratulations to <a href="{{ site.data.author_links['Ruichen Xu'] }}">Ruichen&nbsp;Xu</a> and our collaborators on the acceptance of <a class="news-paper" href="{{ pde_obs.openreview_url }}">PDE-OBS</a> at <strong>ICLR 2027!</strong></p>
+        <p>Our benchmark tests how well models reconstruct and forecast physical fields when the number or placement of sensors changes. We found that adding more sensors at test time does not always improve accuracy. <a href="{{ pde_obs.paper_url }}" aria-label="Read PDE-OBS on arXiv">[arXiv]</a></p>
       </div>
     </li>
   </ul>
