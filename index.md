@@ -10,9 +10,27 @@ layout: homepage
   <p class="contact-note">For research inquiries, please <a href="mailto:{{ site.email }}">contact me by email</a>.</p>
 </section>
 
-<aside id="iclr-2027" class="content-section announcement" aria-label="Publication news">
-  <p><time datetime="2026-12">Dec 2026</time> · <span aria-hidden="true">🎉</span> I’m thrilled to share that <a href="#student-curriculum-title">Less Data, Better Timing (SCC)</a> and <a href="#pde-obs-title">PDE-OBS</a> were accepted to <strong>ICLR 2027!</strong></p>
-</aside>
+{% assign scc = site.data.publications | where: "id", "student-curriculum" | first %}
+{% assign pde_obs = site.data.publications | where: "id", "pde-obs" | first %}
+<section id="iclr-2027" class="content-section announcement" aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul class="news-list" role="list">
+    <li>
+      <time datetime="2026-12">Dec 2026</time>
+      <div>
+        <p><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ scc.openreview_url }}">Less Data, Better Timing&nbsp;(SCC)</a> was accepted to <strong>ICLR 2027!</strong></p>
+        <p>In on-policy distillation, the value of supervision changes as a vision-language model learns. We introduce Student–Curriculum Coupling, in which the curriculum guides the student and the student’s progress determines which examples to use next. <a href="{{ scc.paper_url }}" aria-label="Read Less Data, Better Timing on arXiv">[arXiv]</a></p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2026-12">Dec 2026</time>
+      <div>
+        <p><span aria-hidden="true">🎉</span> Our paper <a href="{{ pde_obs.openreview_url }}">PDE-OBS</a>, led by <a href="{{ site.data.author_links['Ruichen Xu'] }}">Ruichen Xu</a>, was accepted to <strong>ICLR 2027!</strong></p>
+        <p>Our benchmark tests how well models reconstruct and forecast physical fields as the number and locations of sensors change. <a href="{{ pde_obs.paper_url }}" aria-label="Read PDE-OBS on arXiv">[arXiv]</a></p>
+      </div>
+    </li>
+  </ul>
+</section>
 
 {% include publication-list.html %}
 

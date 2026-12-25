@@ -247,28 +247,54 @@ header.site-profile {
 
 .site-main .announcement {
   margin-top: 0;
-  padding-left: 14px;
-  border-left: 2px solid var(--page-accent);
   font-size: 13px;
-  text-wrap: balance;
+  line-height: 1.65;
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-list li {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 18px;
+}
+
+.news-list li + li {
+  margin-top: 18px;
 }
 
 .announcement p {
   margin: 0;
+  text-wrap: pretty;
+}
+
+.announcement p + p {
+  margin-top: 4px;
+  color: var(--page-muted);
 }
 
 .announcement time,
 .announcement strong {
   font-weight: 600;
   white-space: nowrap;
+  color: inherit;
 }
 
 .announcement time {
   color: var(--page-muted);
+  font-variant-numeric: tabular-nums;
 }
 
-.announcement a {
-  display: inline-block;
+.announcement p:first-child a:first-of-type {
+  font-weight: 600;
+}
+
+.announcement p + p a {
+  white-space: nowrap;
 }
 
 /* Dates sit apart from the institution, appointment, and research focus. */
@@ -585,6 +611,15 @@ footer.site-footer {
 
   .introduction .intro-lead {
     font-size: 16px;
+  }
+
+  .news-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+
+  .announcement time {
+    font-size: 12px;
   }
 
   .timeline-entry {
